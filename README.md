@@ -11,8 +11,7 @@ I’ve spent nearly six years architecting and engineering production systems, f
 
 ### What I do now
 
-- **Cloud G, AI engineer and architect.** Enterprise search and AI across 14 shards. If part of the data is offline, it refuses to answer, because half an answer can look complete.
-- **Also at Cloud G.** A WhatsApp AI agent that answers property buyers in Arabic and English, from first commit to release in five weeks.
+- **Cloud G, AI engineer and architect.** Enterprise search and AI across 14 shards. If part of the data is offline, it refuses to answer, because half an answer can look complete. I also built a WhatsApp AI agent that answers property buyers in Arabic and English, from first commit to release in five weeks.
 - **Freelance, for 15+ clients.** AI agents, RAG assistants, chat and voice assistants, and workflow automation.
 
 ### Open source I’ve built
