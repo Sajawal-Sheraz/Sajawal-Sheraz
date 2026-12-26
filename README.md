@@ -16,10 +16,8 @@ I’ve spent nearly six years architecting and engineering production systems, f
 
 ### Open source I’ve built
 
-| | The problem | What I built | Result |
-|---|---|---|---|
-| **[LoopFence](https://github.com/Sajawal-Sheraz/LoopFence)** | AI agents get stuck calling the same tool again and again. | A Python library that stops agents from looping or overspending, and records why. | 6 to 11 runaway calls cut to 2 in a demo |
-| **[SluiceRoute](https://github.com/Sajawal-Sheraz/SluiceRoute)** | Sending every AI request to the largest model is expensive. | A Go proxy that sends each request to the cheapest model that can handle it. | 27% lower cost, for a small loss in accuracy |
+- **[LoopFence](https://github.com/Sajawal-Sheraz/LoopFence)** AI agents get stuck calling the same tool again and again. This Python library stops them from looping or overspending, and records why.<br>*6 to 11 runaway calls cut to 2 in a demo*
+- **[SluiceRoute](https://github.com/Sajawal-Sheraz/SluiceRoute)** Sending every AI request to the largest model is expensive. This Go proxy sends each one to the cheapest model that can handle it.<br>*27% lower cost, for a small loss in accuracy*
 
 ### On my bench: I’m cloning myself
 
